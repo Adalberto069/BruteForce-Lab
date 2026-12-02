@@ -186,3 +186,12 @@ SMBClient: listagem dos compartilhamentos e versão do Samba.
 As evidências mostram o risco de credenciais padrão e da exposição de serviços legados. O laboratório também demonstra a importância de distinguir um resultado positivo de uma resposta inconclusiva e de separar listagem de recursos de comprovação de privilégios. As medidas de mitigação apresentadas são recomendações; sua aplicação e eficácia não foram verificadas neste conjunto de capturas.
 
 > Material educacional para ambientes próprios ou expressamente autorizados. As capturas exibem credenciais demonstrativas do laboratório vulnerável.
+
+## Créditos e origem do desafio
+
+Este laboratório foi desenvolvido como resolução de um desafio prático proposto pela [DIO — Digital Innovation One](https://www.dio.me/), durante a aula ministrada por **Isadora Ferrão**. Os testes, as capturas de tela e a documentação deste repositório correspondem à prática realizada pelo autor do projeto.
+
+Agradecimentos à instrutora e à DIO pela proposta de aprendizado em cibersegurança.
+
+- [Isadora Ferrão — LinkedIn](https://www.linkedin.com/in/isadora-ferrao/)
+- [Isadora Ferrão — GitHub](https://github.com/IsadoraFerrao)
