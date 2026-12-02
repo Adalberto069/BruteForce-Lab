@@ -1,14 +1,13 @@
-# Capturas de tela
+# Evidências do laboratório
 
-Arquivos:
+Sete capturas originais, em ordem cronológica:
 
-- `00-preparacao.png` — publicado.
+- [00-preparacao.png](00-preparacao.png)
+- [01-reconhecimento-nmap.png](01-reconhecimento-nmap.png)
+- [02-ftp-medusa.png](02-ftp-medusa.png)
+- [03-http-medusa.png](03-http-medusa.png)
+- [04-enumeracao-smb.png](04-enumeracao-smb.png)
+- [05-autenticacao-smb.png](05-autenticacao-smb.png)
+- [06-validacao-smb.png](06-validacao-smb.png)
 
-Arquivos previstos:
-
-- `01-ambiente.png`
-- `02-enumeracao-smb.png`
-- `03-autenticacao.png`
-- `04-validacao-smb.png`
-
-Após adicionar cada imagem, habilite o respectivo link Markdown no README principal e remova a indicação de pendência. Revise as capturas antes da publicação para não expor informações sensíveis.
+Consulte o [README principal](../README.md) para interpretação e limitações dos resultados.
