@@ -43,6 +43,12 @@ Documentar testes de autenticação SMB em um ambiente virtual controlado, utili
 
 Capturas do ambiente virtual e dos resultados do laboratório. As imagens serão armazenadas na pasta [`images/`](images/).
 
+### 00 — Preparação do laboratório
+
+Criação da estrutura de pastas e listas de teste no Kali Linux.
+
+![Preparação do laboratório](images/00-preparacao.png)
+
 ### 01 — Ambiente de testes
 
 *Pendente de captura:* Kali Linux e Metasploitable 2.
@@ -63,4 +69,4 @@ Capturas do ambiente virtual e dos resultados do laboratório. As imagens serão
 *Pendente de captura:* resultado da validação SMB.
 <!-- ![Validação SMB](images/04-validacao-smb.png) -->
 
-> Os resultados foram relatados pelo autor. As capturas ainda não foram publicadas. Antes do envio, ocultar informações pessoais, tokens e credenciais que não sejam exclusivamente de demonstração.
+> Os resultados foram relatados pelo autor. A captura de preparação foi publicada; as demais estão pendentes. Antes do envio, ocultar informações pessoais, tokens e credenciais que não sejam exclusivamente de demonstração.

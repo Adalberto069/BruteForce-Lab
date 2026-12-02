@@ -1,5 +1,9 @@
 # Capturas de tela
 
+Arquivos:
+
+- `00-preparacao.png` — publicado.
+
 Arquivos previstos:
 
 - `01-ambiente.png`
