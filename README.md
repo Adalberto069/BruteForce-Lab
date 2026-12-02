@@ -39,6 +39,28 @@ Documentar testes de autenticação SMB em um ambiente virtual controlado, utili
 | Tentativas repetidas de autenticação | Monitorar falhas de login e aplicar políticas de limitação ou bloqueio adequadas. |
 | Exposição de compartilhamentos | Aplicar menor privilégio e restringir o acesso à rede. |
 
-## Evidências
+## 📸 Evidências e capturas de tela
 
-Os resultados acima foram fornecidos pelo autor do laboratório. Capturas de tela e registros de execução ainda não foram adicionados.
+Capturas do ambiente virtual e dos resultados do laboratório. As imagens serão armazenadas na pasta [`images/`](images/).
+
+### 01 — Ambiente de testes
+
+*Pendente de captura:* Kali Linux e Metasploitable 2.
+<!-- ![Ambiente de testes](images/01-ambiente.png) -->
+
+### 02 — Enumeração SMB
+
+*Pendente de captura:* evidência da enumeração no laboratório.
+<!-- ![Enumeração SMB](images/02-enumeracao-smb.png) -->
+
+### 03 — Teste de autenticação
+
+*Pendente de captura:* resultado do teste de autenticação.
+<!-- ![Teste de autenticação](images/03-autenticacao.png) -->
+
+### 04 — Validação dos compartilhamentos
+
+*Pendente de captura:* resultado da validação SMB.
+<!-- ![Validação SMB](images/04-validacao-smb.png) -->
+
+> Os resultados foram relatados pelo autor. As capturas ainda não foram publicadas. Antes do envio, ocultar informações pessoais, tokens e credenciais que não sejam exclusivamente de demonstração.
